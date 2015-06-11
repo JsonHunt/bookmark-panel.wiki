@@ -11,7 +11,7 @@ imports, def, and class
 		filename: '.py'
 		regexp: ///^((from)?(.*))?import\s(.*)///
 		labelfx: (match)->
-			return "import #{match[1]}"
+			return "import #{match[4]}"
 	},{
 		filename: '.py'
 		regexp: ///[\s]*class (.*):///
