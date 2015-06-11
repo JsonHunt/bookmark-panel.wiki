@@ -9,7 +9,7 @@ imports, def, and class
 			return "def #{match[1]}"
 	},{
 		filename: '.py'
-                regexp: ///^((from)?(.*))?import\s(.*)///
+		regexp: ///^((from)?(.*))?import\s(.*)///
 		labelfx: (match)->
 			return "import #{match[1]}"
 	},{
