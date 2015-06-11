@@ -1,4 +1,5 @@
 Additional Bookmarks for Python
+imports, def, and class
 
 ```coffee
 	},{
@@ -8,7 +9,7 @@ Additional Bookmarks for Python
 			return "def #{match[1]}"
 	},{
 		filename: '.py'
-		regexp: ///^[\s]*import\s(.*)///
+                regexp: ///^((from)?(.*))?import\s(.*)///
 		labelfx: (match)->
 			return "import #{match[1]}"
 	},{
